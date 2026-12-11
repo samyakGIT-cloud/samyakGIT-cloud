@@ -111,9 +111,9 @@ Medallion lakehouse on S3 + AWS Glue unifying patient records, diagnostics, and 
 
 ---
 
-## Education & Certifications
+## Education 
 
-**B.Sc. Data Science** — In Progress
+**B.Sc. Data Science** — 2027 Batch In Progress
 
 Coursework: Statistical Modelling · Database Systems · Machine Learning · Cloud Computing · Data Engineering
 
