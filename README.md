@@ -117,9 +117,6 @@ Medallion lakehouse on S3 + AWS Glue unifying patient records, diagnostics, and 
 
 Coursework: Statistical Modelling · Database Systems · Machine Learning · Cloud Computing · Data Engineering
 
-**Certifications**
-- AWS Certified Solution Architect Associate *(SAA-C03)* — In Progress
-
 ---
 
 ## What I'm Building Toward
